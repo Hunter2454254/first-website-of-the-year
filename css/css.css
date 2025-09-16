@@ -138,3 +138,6 @@ button {
   max-width: 100%;
   height: auto;
 }
+.bigger{
+    font-size: 100px;
+}
